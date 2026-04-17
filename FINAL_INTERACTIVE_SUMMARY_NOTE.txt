@@ -1,0 +1,4 @@
+v3 fixes:
+- Selected animal preview now stays blank when switching to a registry subsection where the selected animal is not present.
+- Fixed JSX structure in Herd Analytics after monthly summary detail insertion.
+- Monthly summary counts remain clickable for calvings, stillbirths, abortions, mortality, and lactations completed.

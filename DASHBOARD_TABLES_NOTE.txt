@@ -1,0 +1,7 @@
+Dashboard widgets/cards were replaced with live summary tables linked to app data.
+Added:
+- Herd Snapshot table
+- Reproductive Status for Animals in Milk (days in milk buckets)
+- Reproductive Status for Dry Animals
+- Reproductive Status for Heifers (age-in-month buckets)
+The tables update in real time from the underlying herd data.

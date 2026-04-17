@@ -1,0 +1,3 @@
+Fixed homepage rendering so Operational Snapshot is fully removed from Home.
+Home now shows only placeholder message cards for Network Project, DairyScope App, CIRB, and ICAR.
+Dashboard content appears only when Dashboard is clicked.

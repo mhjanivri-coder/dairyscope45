@@ -1,0 +1,8 @@
+This package is rebuilt from the uploaded working CIRB app base.
+The left panel is now clickable and controls these sections:
+- Dashboard
+- Current Herd (Female / Male submenu)
+- Archives (Female / Male submenu)
+- Herd Analytics
+- Add Animal
+Build checked successfully with npm run build.

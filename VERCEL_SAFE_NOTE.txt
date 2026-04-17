@@ -1,0 +1,2 @@
+This package is configured to avoid the npm 'Exit handler never called' issue on Vercel.
+Added .npmrc, vercel.json with explicit install/build commands, and pinned engines/packageManager.

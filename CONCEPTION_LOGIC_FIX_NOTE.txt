@@ -1,0 +1,4 @@
+v6 conception fix:
+- Conception dashboard and all conception summaries now source directly from allAIEvents.
+- AI totals come from aiRecords.aiDate.
+- Conceptions come from explicit Conceived result or parity conceptionDate matched to the latest AI on/before that date.

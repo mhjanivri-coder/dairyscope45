@@ -1,0 +1,3 @@
+Homepage operational snapshot removed.
+Added left panel Home option and placeholder message cards for Network Project, DairyScope App, CIRB, and ICAR.
+Dashboard now starts only when Dashboard is clicked.
